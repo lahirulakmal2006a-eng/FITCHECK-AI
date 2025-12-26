@@ -1,0 +1,7 @@
+{
+  "name": "FitCheck AI - Virtual Try-On",
+  "description": "A high-end virtual dressing room that uses Gemini AI to let users visualize how clothes will look on them by simply uploading a personal photo and a garment image.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
